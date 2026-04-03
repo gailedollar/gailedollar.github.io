@@ -1,0 +1,195 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Zyronne Y. Penuela | Computer Engineering Graduate</title>
+  <script src="https://cdn.tailwindcss.com"></script>
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.6.0/css/all.min.css">
+  <style>
+    body { font-family: 'Inter', system-ui, sans-serif; }
+    .profile-img {
+      width: 280px;
+      height: 280px;
+      object-fit: cover;
+      border: 6px solid #10b981;
+      transition: transform 0.3s ease;
+    }
+    .profile-img:hover {
+      transform: scale(1.05);
+    }
+    .hero-bg {
+      background-image: linear-gradient(rgba(9, 9, 11, 0.75), rgba(9, 9, 11, 0.85)), 
+                        url('https://i.imgur.com/vcWVahn.jpeg');
+      background-size: cover;
+      background-position: center;
+      background-attachment: fixed;
+    }
+  </style>
+</head>
+<body class="bg-zinc-950 text-white">
+
+  <!-- Simple Navbar (no picture here) -->
+  <nav class="fixed top-0 w-full bg-zinc-950 border-b border-zinc-800 z-50">
+    <div class="max-w-6xl mx-auto px-6 py-4 flex justify-between items-center">
+      <h1 class="text-2xl font-bold">Zyronne Y. Penuela</h1>
+      <div class="flex gap-8 text-sm">
+        <a href="#about" class="hover:text-emerald-400 transition">About</a>
+        <a href="#skills" class="hover:text-emerald-400 transition">Skills</a>
+        <a href="#education" class="hover:text-emerald-400 transition">Education</a>
+        <a href="#projects" class="hover:text-emerald-400 transition">Projects</a>
+        <a href="#contact" class="hover:text-emerald-400 transition">Contact</a>
+      </div>
+    </div>
+  </nav>
+
+  <!-- Hero with your new wallpaper -->
+  <section class="hero-bg min-h-screen flex items-center justify-center pt-16">
+    <div class="max-w-6xl mx-auto px-6 grid md:grid-cols-2 gap-12 items-center">
+      <div class="text-center md:text-left">
+        <h2 class="text-6xl md:text-7xl font-bold mb-4">Hi, I'm Zyronne 👋</h2>
+        <p class="text-3xl text-emerald-400 mb-6">Computer Engineering Graduate</p>
+        <p class="text-xl text-zinc-300 mb-10 max-w-lg mx-auto md:mx-0">
+          Passionate about software & hardware troubleshooting, application development, and delivering excellent technical support.
+        </p>
+        <div class="flex gap-4 justify-center md:justify-start">
+          <a href="#projects" class="bg-emerald-500 hover:bg-emerald-600 px-8 py-4 rounded-xl font-medium text-lg transition">
+            View My Projects ↓
+          </a>
+          <a href="#contact" class="border border-white hover:bg-white hover:text-zinc-950 px-8 py-4 rounded-xl font-medium text-lg transition">
+            Get in Touch
+          </a>
+        </div>
+      </div>
+
+      <!-- Your original realistic profile picture -->
+      <div class="flex justify-center">
+        <img src="https://i.imgur.com/JBL2rjJ.jpeg" 
+             alt="Zyronne Y. Penuela"
+             class="profile-img rounded-full shadow-2xl">
+      </div>
+    </div>
+  </section>
+
+  <!-- About -->
+  <section id="about" class="py-24 bg-zinc-900">
+    <div class="max-w-6xl mx-auto px-6">
+      <h2 class="text-4xl font-bold mb-12 text-center">About Me</h2>
+      <div class="max-w-3xl mx-auto text-zinc-300 text-lg leading-relaxed">
+        Hi, my name is Zyronne Penuela. I am a graduate of the Bachelor of Science in Computer Engineering at the University of Science and Technology in Southern Philippines. 
+        With a strong foundation in both software and hardware troubleshooting, I bring hands-on experience in problem solving and technical support. 
+        I am also proficient in Application Development using Android Studio. I thrive in team-oriented environments and I'm eager to apply my academic knowledge and practical experience in a professional setting.
+      </div>
+    </div>
+  </section>
+
+  <!-- Skills -->
+  <section id="skills" class="py-24">
+    <div class="max-w-6xl mx-auto px-6">
+      <h2 class="text-4xl font-bold mb-12 text-center">Skills & Tools</h2>
+      <div class="grid grid-cols-2 md:grid-cols-4 gap-6">
+        <div class="bg-zinc-800 hover:bg-zinc-700 p-6 rounded-2xl text-center transition">HTML & CSS</div>
+        <div class="bg-zinc-800 hover:bg-zinc-700 p-6 rounded-2xl text-center transition">Java & Kotlin</div>
+        <div class="bg-zinc-800 hover:bg-zinc-700 p-6 rounded-2xl text-center transition">Android Studio</div>
+        <div class="bg-zinc-800 hover:bg-zinc-700 p-6 rounded-2xl text-center transition">Microsoft Office</div>
+        <div class="bg-zinc-800 hover:bg-zinc-700 p-6 rounded-2xl text-center transition">Software & Hardware Troubleshooting</div>
+        <div class="bg-zinc-800 hover:bg-zinc-700 p-6 rounded-2xl text-center transition">Data Processing</div>
+        <div class="bg-zinc-800 hover:bg-zinc-700 p-6 rounded-2xl text-center transition">Customer Service & Technical Support</div>
+        <div class="bg-zinc-800 hover:bg-zinc-700 p-6 rounded-2xl text-center transition">Problem Solving</div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Education -->
+  <section id="education" class="py-24 bg-zinc-900">
+    <div class="max-w-6xl mx-auto px-6">
+      <h2 class="text-4xl font-bold mb-12 text-center">Education</h2>
+      <div class="max-w-2xl mx-auto space-y-8">
+        <div>
+          <h3 class="text-2xl font-semibold">Bachelor of Science in Computer Engineering</h3>
+          <p class="text-emerald-400">University of Science and Technology in Southern Philippines • SY 2020 – 2025</p>
+        </div>
+        <div>
+          <h3 class="text-2xl font-semibold">Senior High School (STEM)</h3>
+          <p class="text-emerald-400">Gusa Regional Science High School - X • SY 2018 – 2020</p>
+        </div>
+        <div>
+          <h3 class="text-2xl font-semibold">Junior High School</h3>
+          <p class="text-emerald-400">Gusa Regional Science High School - X • SY 2014 – 2018</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Projects -->
+  <section id="projects" class="py-24">
+    <div class="max-w-6xl mx-auto px-6">
+      <h2 class="text-4xl font-bold mb-12 text-center">My Projects</h2>
+      <div class="grid md:grid-cols-3 gap-8">
+        <div class="bg-zinc-800 rounded-3xl overflow-hidden">
+          <div class="h-56 bg-gradient-to-br from-emerald-400 to-cyan-500 flex items-center justify-center text-6xl">🏍️</div>
+          <div class="p-8">
+            <h3 class="text-2xl font-semibold mb-2">Motorcycle Smart Ignition System</h3>
+            <p class="text-zinc-400 mb-6">Android-based smart ignition system for motorcycles.</p>
+            <a href="https://github.com/gailedollar/ApplicationStarter" target="_blank" class="text-emerald-400 hover:underline flex items-center gap-2">View on GitHub <i class="fas fa-arrow-right"></i></a>
+          </div>
+        </div>
+        <div class="bg-zinc-800 rounded-3xl overflow-hidden">
+          <div class="h-56 bg-gradient-to-br from-purple-400 to-pink-500 flex items-center justify-center text-6xl">🅿️</div>
+          <div class="p-8">
+            <h3 class="text-2xl font-semibold mb-2">Online Parking Slot Availability</h3>
+            <p class="text-zinc-400 mb-6">Real-time system to check and reserve available parking slots.</p>
+            <span class="text-zinc-500 text-sm">Project in progress • More details coming soon</span>
+          </div>
+        </div>
+        <div class="bg-zinc-800 rounded-3xl overflow-hidden">
+          <div class="h-56 bg-gradient-to-br from-amber-400 to-red-500 flex items-center justify-center text-6xl">📅</div>
+          <div class="p-8">
+            <h3 class="text-2xl font-semibold mb-2">Web-Based Calendar</h3>
+            <p class="text-zinc-400 mb-6">Simple and clean web calendar for scheduling and event management.</p>
+            <a href="https://github.com/gailedollar/calendar" target="_blank" class="text-emerald-400 hover:underline flex items-center gap-2">View on GitHub <i class="fas fa-arrow-right"></i></a>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Contact Form -->
+  <section id="contact" class="py-24">
+    <div class="max-w-6xl mx-auto px-6">
+      <h2 class="text-4xl font-bold mb-12 text-center">Send Me a Message</h2>
+      <p class="text-center text-zinc-400 mb-10 max-w-md mx-auto">Have a question, project idea, or just want to say hi? Fill out the form below.</p>
+
+      <form action="https://formsubmit.co/zyronnework@gmail.com" method="POST" class="max-w-2xl mx-auto bg-zinc-800 p-8 rounded-3xl">
+        <div class="grid md:grid-cols-2 gap-6">
+          <div>
+            <label class="block text-sm mb-2 text-zinc-400">Your Name</label>
+            <input type="text" name="name" required class="w-full bg-zinc-900 border border-zinc-700 rounded-2xl px-5 py-4 focus:outline-none focus:border-emerald-400">
+          </div>
+          <div>
+            <label class="block text-sm mb-2 text-zinc-400">Your Email</label>
+            <input type="email" name="email" required class="w-full bg-zinc-900 border border-zinc-700 rounded-2xl px-5 py-4 focus:outline-none focus:border-emerald-400">
+          </div>
+        </div>
+        <div class="mt-6">
+          <label class="block text-sm mb-2 text-zinc-400">Subject</label>
+          <input type="text" name="subject" placeholder="Job opportunity / Project collaboration / Just saying hi" class="w-full bg-zinc-900 border border-zinc-700 rounded-2xl px-5 py-4 focus:outline-none focus:border-emerald-400">
+        </div>
+        <div class="mt-6">
+          <label class="block text-sm mb-2 text-zinc-400">Message</label>
+          <textarea name="message" rows="6" required class="w-full bg-zinc-900 border border-zinc-700 rounded-3xl px-5 py-4 focus:outline-none focus:border-emerald-400 resize-y"></textarea>
+        </div>
+        <input type="hidden" name="_next" value="#contact">
+        <input type="hidden" name="_captcha" value="false">
+        <input type="hidden" name="_subject" value="New message from Portfolio!">
+        <button type="submit" class="mt-8 w-full bg-emerald-600 hover:bg-emerald-700 text-white font-medium text-xl py-5 rounded-2xl transition flex items-center justify-center gap-3">
+          <i class="fas fa-paper-plane"></i> Send Message
+        </button>
+      </form>
+
+      <p class="text-center text-zinc-500 mt-10 text-sm">Messages go straight to my Gmail • I usually reply within 24 hours</p>
+    </div>
+  </section>
+
+</body>
+</html>
